@@ -1,0 +1,23 @@
+name: Bug report
+description: Reproduce an unexpected result with synthetic data
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Never include workplace data, files, URLs, secrets or raw logs.
+  - type: input
+    id: runtime
+    attributes:
+      label: Browser and runtime versions
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce using sample data
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed results
+    validations:
+      required: true

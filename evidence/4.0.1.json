@@ -1,0 +1,15 @@
+{
+  "engine": "4.0.1",
+  "ansi": "true",
+  "cast": "CAST_INVALID_INPUT",
+  "try_cast": {
+    "rows": 100000,
+    "valid": 99900,
+    "total": 4950000
+  },
+  "groups": 50,
+  "altered_groups": 50,
+  "changed_groups": 1,
+  "delta_cents": 100,
+  "groups_sha256": "b8f946f102325581025b6fcdd0378e218d17004d8f4fe89901690ddd9dd4c700"
+}

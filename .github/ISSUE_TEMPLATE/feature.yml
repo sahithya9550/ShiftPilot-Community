@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest a runtime, dependency check or workflow improvement
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Omit sensitive data, job definitions and credentials.
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What result would help you decide?
+    validations:
+      required: true
