@@ -2,19 +2,22 @@
 
 # ShiftPilot AI
 
-**Check a Databricks job in your browser before you change the runtime.**
+**Catch changed outputs before a Databricks runtime upgrade goes live.**
 
-[**Analyze a job**](https://shiftpilot-ai-fsaa.onrender.com/analyze.html) · [Interactive demo](https://shiftpilot-ai-fsaa.onrender.com/) · [Spark experiments](evidence/README.md) · [Open an issue](https://github.com/sahithya9550/ShiftPilot-Community/issues/new/choose)
+[**Take the two-row challenge**](WALKTHROUGH.md) · [Download the free kit](https://raw.githubusercontent.com/sahithya9550/ShiftPilot-Community/e980332685c0fa77157f234730d8ef3e9fff65d4/downloads/shiftpilot-regression-kit-v0.1.0.zip) · [Try the browser analyzer](https://shiftpilot-ai-fsaa.onrender.com/analyze.html)
 
 </div>
 
 ## Same row count. Different totals.
 
-**Download and run a reproducible upgrade check.** Two synthetic extracts both have two rows, but the candidate drops from 200.00 to 199.25. The kit finds the changed order by ID. The difference is injected for teaching, not a claimed Databricks defect.
+| Check | Baseline | Candidate |
+| --- | ---: | ---: |
+| Rows | 2 | 2 |
+| Total | 200.00 | 199.25 |
 
-[Download the kit (ZIP)](https://raw.githubusercontent.com/sahithya9550/ShiftPilot-Community/main/downloads/shiftpilot-regression-kit-v0.1.0.zip) · [Open the Databricks/Jupyter notebook](regression-kit/regression.ipynb) · [Read the staging checklist](regression-kit/CHECKLIST.md)
+A row-count check passes. The [regression kit](regression-kit/README.md) flags the changed order by ID. Try the walkthrough first, then run the Apache-2.0 notebook or Python CLI with the included synthetic CSVs. Python needs no third-party packages; the sample needs no Databricks workspace. The difference is deliberately injected, not a reported Databricks defect.
 
-## Start with a sample
+## Check dependencies with the browser analyzer
 
 1. Open the [free analyzer](https://shiftpilot-ai-fsaa.onrender.com/analyze.html). Choose **Load example** and **Compare upgrades**.
 2. Compare the two 16.4 LTS cards. The Python wheel targets CPython 3.10. Switching from Scala 2.12 to 2.13 adds a second conflict.
