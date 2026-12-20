@@ -8,6 +8,12 @@
 
 </div>
 
+## Same row count. Different totals.
+
+**Download and run a reproducible upgrade check.** Two synthetic extracts both have two rows, but the candidate drops from 200.00 to 199.25. The kit finds the changed order by ID. The difference is injected for teaching, not a claimed Databricks defect.
+
+[Download the kit (ZIP)](https://raw.githubusercontent.com/sahithya9550/ShiftPilot-Community/main/downloads/shiftpilot-regression-kit-v0.1.0.zip) · [Open the Databricks/Jupyter notebook](regression-kit/regression.ipynb) · [Read the staging checklist](regression-kit/CHECKLIST.md)
+
 ## Start with a sample
 
 1. Open the [free analyzer](https://shiftpilot-ai-fsaa.onrender.com/analyze.html). Choose **Load example** and **Compare upgrades**.

@@ -1,0 +1,17 @@
+{
+  "status": "FAIL",
+  "baseline_rows": 2,
+  "candidate_rows": 2,
+  "baseline_total": "200.00",
+  "candidate_total": "199.25",
+  "candidate_minus_baseline": "-0.75",
+  "changed": [
+    {
+      "order_id": "A-102",
+      "baseline": "80.00",
+      "candidate": "79.25"
+    }
+  ],
+  "added": [],
+  "removed": []
+}
